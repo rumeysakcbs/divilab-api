@@ -1,0 +1,17 @@
+{
+  "name": "divilab-api",
+  "version": "1.0.0",
+  "description": "DIVILAB - Task and Project Management REST API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["nodejs", "express", "rest-api", "task-management"],
+  "author": "Rumeysa Kocabas",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
