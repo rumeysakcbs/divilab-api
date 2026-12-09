@@ -42,15 +42,17 @@ divilab-api/
 │   │   └── logger.js
 │   └── routes/
 │       └── taskRoutes.js
-├── tasks/
-│   ├── T01-create-task.png
-│   ├── T02-missing-title.png
-│   ├── T03-list-tasks.png
-│   ├── T04-get-task.png
-│   ├── T05-task-not-found.png
-│   ├── T06-update-task.png
-│   ├── T07-delete-task.png
-│   └── T08-verify-deletion.png
+├── docs/
+│   ├── proje-tanitim.pdf
+│   └── screenshots/
+│       ├── T01-create-task.png
+│       ├── T02-missing-title.png
+│       ├── T03-list-tasks.png
+│       ├── T04-get-task.png
+│       ├── T05-task-not-found.png
+│       ├── T06-update-task.png
+│       ├── T07-delete-task.png
+│       └── T08-verify-deletion.png
 ├── server.js
 ├── package.json
 ├── package-lock.json
